@@ -42,19 +42,23 @@ export default function Services() {
           <p className="uppercase tracking-[7px] text-lime-500 font-semibold text-sm">
             OUR SERVICES
           </p>
-<div className = "h-1.5" />
+          <div className="h-1.5" />
+          
           <h2 className="mt-4 text-4xl md:text-5xl lg:text-4.5xl font-bold text-slate-900">
             What We Offer
           </h2>
-<div className="flex justify-center mt-3000">
-  <span className="w-70 h-1.5 rounded-full bg-gradient-to-r from-lime-100 to-emerald-400" />
-</div>
-<div className = "h-3" />
+          
+          <div className="flex justify-center mt-6">
+            <span className="w-70 h-1.5 rounded-full bg-gradient-to-r from-lime-100 to-emerald-400" />
+          </div>
+          
+          <div className="h-3" />
+          
           <p className="mt-6 text-gray-600 text-lg leading-8">
             From precision braiding to flawless nails and beauty treatments,
             we're committed to helping you look and feel your absolute best.
           </p>
-<div className = "h-3" />
+          <div className="h-3" />
         </div>
 
         {/* Service Cards */}
