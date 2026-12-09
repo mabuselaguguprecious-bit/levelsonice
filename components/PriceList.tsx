@@ -1,177 +1,163 @@
-export default function PriceList() {
-  return (
-    <section
-      id="prices"
-      className="bg-white py-16 md:py-28 overflow-x-hidden w-full"
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+'use client';
 
-        {/* Heading */}
+import { FaCheckCircle, FaClock, FaCalendar } from "react-icons/fa";
+
+const hairServices = [
+  { service: "Knotless Braids", ourFiber: "R700", clientFiber: "R550" },
+  { service: "Goddess Braids", ourFiber: "R800", clientFiber: "R600" },
+  { service: "Goddess Braids - Shoulder Length", ourFiber: "R600", clientFiber: "R450" },
+  { service: "Boho Braids", ourFiber: "R800", clientFiber: "R600" },
+  { service: "Box Braids / Normal Braids", ourFiber: "R650", clientFiber: "R500" },
+  { service: "French Curls", ourFiber: "R550", note: "Client provides fibre" },
+  { service: "French Curls Short", ourFiber: "R550", note: "Client provides fibre" },
+  { service: "French Curls Goddess", ourFiber: "R600", note: "Client provides fibre" },
+  { service: "Jayda Wayda", ourFiber: "R450", note: "Client provides weave" },
+  { service: "Sew In / Crochets", ourFiber: "R350" },
+  { service: "Cornrows - Wig lines", ourFiber: "R100" },
+  { service: "Cornrows - With style", ourFiber: "R150" },
+  { service: "Cornrows - Style and small", ourFiber: "R200" },
+  { service: "Amabhengi", ourFiber: "R600", clientFiber: "R500" },
+  { service: "Amabhengi + Curls", ourFiber: "R650", clientFiber: "R550" },
+  { service: "Straight Up", ourFiber: "R450", clientFiber: "R400" },
+  { service: "Straight Up + Curls", ourFiber: "R500", clientFiber: "R420" },
+  { service: "Straight Back + Curls", ourFiber: "R450", clientFiber: "R350" },
+  { service: "Straight Back", ourFiber: "R350", clientFiber: "R300" },
+  { service: "Straight Side", ourFiber: "R500", clientFiber: "R400" },
+  { service: "Twist + Curls", ourFiber: "R800", clientFiber: "R600" },
+  { service: "Twist", ourFiber: "R700", clientFiber: "R550" },
+  { service: "Bob Braids", ourFiber: "R500", clientFiber: "R400" },
+  { service: "Gel Phondo", ourFiber: "R250", note: "Client provides weave" },
+  { service: "Passion Twist", ourFiber: "R500", note: "Client provides fibre" },
+  { service: "Passion Twist Small Size", ourFiber: "R550", note: "Client provides fibre" },
+  { service: "Butterfly Locs", ourFiber: "R500", note: "Client provides fibre" },
+  { service: "Butterfly Locs Hand Made", ourFiber: "R600", note: "Client provides fibre" },
+  { service: "Jungle Braids", ourFiber: "R850", clientFiber: "R700" },
+  { service: "Wash Short Hair", ourFiber: "R50" },
+  { service: "Afro Wash", ourFiber: "R100" },
+  { service: "Restore / Soft n Free", ourFiber: "R150" },
+  { service: "Dark n Lovely", ourFiber: "R250" },
+  { service: "Blow Out", ourFiber: "R100" },
+  { service: "Treatment", ourFiber: "R150" },
+];
+
+export default function Pricing() {
+  return (
+    <section id="prices" className="bg-white py-16 md:py-28 overflow-x-hidden w-full">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-12 md:mb-20">
           <p className="uppercase tracking-[4px] md:tracking-[6px] text-lime-500 font-semibold text-xs md:text-sm">
-            PRICE LIST
+            OUR PRICES
           </p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mt-3 md:mt-5">
+          <div className="h-3" /> 
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mt-3 md:mt-5 leading-tight">
             Beauty Services
           </h2>
-          <p className="text-gray-600 text-sm sm:text-base md:text-lg leading-7 md:leading-9 mt-4 md:mt-8 px-4">
-            Affordable professional beauty services with transparent pricing.
-            Contact us if you have any questions or would like a personalised quote.
+          <div className="h-3" /> 
+          <div className="flex justify-center mt-4 md:mt-6">
+            <span className="w-16 md:w-20 h-1.5 rounded-full bg-gradient-to-r from-lime-400 to-emerald-400" />
+          </div>
+          <div className="h-3" /> 
+          <p className="text-gray-600 text-sm sm:text-base md:text-lg mt-6 md:mt-8 leading-7 md:leading-8 px-4">
+            Transparent pricing with no hidden costs. Professional beauty
+            services delivered by experienced stylists.
           </p>
-        </div>
-
-        {/* Braids */}
-        <div className="mb-16 md:mb-20">
-          <div className="flex items-center gap-3 md:gap-4 mb-6 md:mb-10">
-            <div className="w-8 md:w-12 h-1 bg-lime-500 rounded-full" />
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900">Braids</h3>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
-            {[
-              ["Knotless Braids", "From R550"],
-              ["Goddess Braids", "From R600"],
-              ["Goddess Braids (Shoulder Length)", "From R450"],
-              ["Boho Braids", "From R600"],
-              ["Box Braids / Normal Braids", "From R500"],
-              ["French Curls", "From R550"],
-              ["French Curls (Short)", "From R550"],
-              ["French Curls Goddess", "From R600"],
-              ["Jayda Wayda", "From R450"],
-              ["Sew In / Crochets", "From R350"],
-              ["Cornrows (Wig Lines)", "From R100"],
-              ["Cornrows (With Style)", "From R150"],
-              ["Cornrows (Style & Small)", "From R200"],
-              ["Amabhengi", "From R500"],
-              ["Amabhengi + Curls", "From R550"],
-              ["Straight Up", "From R400"],
-              ["Straight Up + Curls", "From R420"],
-              ["Straight Back + Curls", "From R350"],
-              ["Straight Back", "From R300"],
-              ["Straight Side", "From R400"],
-              ["Twist + Curls", "From R600"],
-              ["Twist", "From R550"],
-              ["Bob Braids", "From R400"],
-              ["Gel Phondo", "From R250"],
-              ["Passion Twist", "From R500"],
-              ["Passion Twist (Small Size)", "From R550"],
-              ["Butterfly Locs", "From R500"],
-              ["Butterfly Locs (Hand Made)", "From R600"],
-              ["Jungle Braids", "From R700"],
-            ].map(([service, price]) => (
-              <div
-                key={service}
-                className="bg-gray-50 rounded-2xl md:rounded-3xl border border-gray-200 p-5 md:p-8 hover:border-lime-400 hover:shadow-xl transition"
-              >
-                <h4 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900">{service}</h4>
-                <p className="text-lime-500 text-2xl sm:text-3xl md:text-4xl font-black mt-4 md:mt-6">{price}</p>
-              </div>
-            ))}
+          <div className="h-3" /> 
+          <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6 mt-6 md:mt-8 text-xs md:text-sm">
+            <span className="flex items-center gap-1.5 md:gap-2 text-gray-600">
+              <FaClock className="text-lime-500" />
+              7 Days Open
+            </span>
+            <span className="flex items-center gap-1.5 md:gap-2 text-gray-600">
+              <FaCalendar className="text-lime-500" />
+              09:00 Opens Weekdays
+            </span>
           </div>
         </div>
+        <div className="h-4" /> 
 
-        {/* Wash & Relax */}
-        <div>
-          <div className="flex items-center gap-3 md:gap-4 mb-6 md:mb-10">
-            <div className="w-8 md:w-12 h-1 bg-lime-500 rounded-full" />
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900">Wash &amp; Relax</h3>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
-            {[
-              ["Wash Short Hair", "From R50"],
-              ["Afro Wash", "From R100"],
-              ["Restore / Soft n Free", "From R150"],
-              ["Dark n Lovely", "From R250"],
-              ["Blow Out", "From R100"],
-              ["Treatment", "From R150"],
-            ].map(([service, price]) => (
-              <div
-                key={service}
-                className="bg-gray-50 rounded-2xl md:rounded-3xl border border-gray-200 p-5 md:p-8 hover:border-lime-400 hover:shadow-xl transition"
-              >
-                <h4 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900">{service}</h4>
-                <p className="text-lime-500 text-2xl sm:text-3xl md:text-4xl font-black mt-4 md:mt-6">{price}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Student Discount */}
-        <div className="mt-16 md:mt-24">
-          <div className="rounded-[28px] md:rounded-[36px] bg-gradient-to-r from-lime-500 to-emerald-500 p-6 sm:p-8 md:p-12 text-center">
-            <p className="uppercase tracking-[4px] md:tracking-[5px] text-white font-semibold text-xs md:text-sm">
-              STUDENT SPECIAL
-            </p>
-            <h3 className="text-3xl sm:text-4xl md:text-5xl font-black text-white mt-3 md:mt-5">10% OFF</h3>
-            <p className="text-white text-base sm:text-lg md:text-xl mt-4 md:mt-6 leading-7 md:leading-8 max-w-3xl mx-auto px-4">
-              High school learners, college students and university students
-              receive <strong>10% OFF</strong>.
-              Simply present a valid South African ID.
-            </p>
-          </div>
-        </div>
-
-        {/* Extras */}
-        <div className="mt-16 md:mt-24">
-          <div className="flex items-center gap-3 md:gap-4 mb-6 md:mb-10">
-            <div className="w-8 md:w-12 h-1 bg-lime-500 rounded-full" />
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900">Additional Services</h3>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
-            <div className="bg-gray-50 rounded-2xl md:rounded-3xl border border-gray-200 p-5 md:p-8 hover:border-lime-400 transition">
-              <h4 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900">Ear Piercing</h4>
-              <p className="text-gray-600 text-sm md:text-base mt-3 md:mt-4">Professional ear piercing available.</p>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+          {/* Hair */}
+          <div className="rounded-3xl bg-white border border-gray-200 shadow-xl overflow-hidden hover:shadow-2xl hover:shadow-lime-500/10 transition-shadow duration-300 flex flex-col md:col-span-2 lg:col-span-1">
+            <div className="bg-gradient-to-r from-lime-50 to-emerald-50 border-b border-gray-200 p-6 md:p-8">
+              <p className="uppercase tracking-[4px] md:tracking-[5px] text-lime-600 text-xs md:text-sm font-semibold">
+                Hair
+              </p>
+              <h3 className="text-3xl md:text-4xl font-bold text-slate-900 mt-1 md:mt-2">
+                Hair Styling
+              </h3>
+              <p className="text-gray-600 text-sm md:text-base mt-2 md:mt-3">
+                Braids, twists, cornrows, washes and more.
+              </p>
             </div>
-            <div className="bg-gray-50 rounded-2xl md:rounded-3xl border border-gray-200 p-5 md:p-8 hover:border-lime-400 transition">
-              <h4 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900">Nose Piercing</h4>
-              <p className="text-gray-600 text-sm md:text-base mt-3 md:mt-4">Professional nose piercing available.</p>
+            <div className="p-5 md:p-7 space-y-4 md:space-y-5 flex-1">
+              {hairServices.map((item, index) => (
+                <div key={index} className="border-b border-gray-100 pb-4 md:pb-5 last:border-none">
+                  <div className="flex justify-between items-start">
+                    <div className="flex items-start gap-2 md:gap-3">
+                      <FaCheckCircle className="text-lime-500 mt-0.5 md:mt-1 flex-shrink-0 text-sm md:text-base" />
+                      <div>
+                        <h4 className="font-semibold text-sm md:text-base text-slate-900">{item.service}</h4>
+                        {item.clientFiber && (
+                          <p className="text-xs text-gray-500 mt-0.5 md:mt-1">
+                            Client fibre: <span className="text-slate-700">{item.clientFiber}</span>
+                          </p>
+                        )}
+                        {item.note && <p className="text-xs text-gray-500 mt-0.5 md:mt-1">{item.note}</p>}
+                      </div>
+                    </div>
+                    <span className="font-bold text-lime-600 whitespace-nowrap ml-2 md:ml-4 text-sm md:text-base">{item.ourFiber}</span>
+                  </div>
+                </div>
+              ))}
             </div>
-            <div className="bg-gray-50 rounded-2xl md:rounded-3xl border border-gray-200 p-5 md:p-8 hover:border-lime-400 transition">
-              <h4 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900">Complimentary While You Wait</h4>
-              <ul className="text-gray-600 text-sm md:text-base mt-3 md:mt-4 space-y-1.5 md:space-y-2">
-                <li>☕ Coffee</li>
-                <li>🧃 Juice</li>
-                <li>🍷 Wine</li>
-                <li>💨 Hookah</li>
-                <li>📶 Free Wi-Fi</li>
-              </ul>
+          </div>
+
+          {/* Nails */}
+          <div className="rounded-3xl bg-white border border-gray-200 shadow-xl overflow-hidden hover:shadow-2xl hover:shadow-lime-500/10 transition-shadow duration-300 flex flex-col">
+            <div className="bg-gradient-to-r from-lime-50 to-emerald-50 border-b border-gray-200 p-6 md:p-8">
+              <p className="uppercase tracking-[4px] md:tracking-[5px] text-lime-600 text-xs md:text-sm font-semibold">Nails</p>
+              <h3 className="text-3xl md:text-4xl font-bold text-slate-900 mt-1 md:mt-2">Nail Services</h3>
+              <p className="text-gray-600 text-sm md:text-base mt-2 md:mt-3">Beautiful nails finished to perfection.</p>
+            </div>
+            <div className="p-5 md:p-7 space-y-4 md:space-y-5 flex-1">
+              {[
+                ["Plain", "R250"], ["Acrylic Overlay", "R200"], ["Ombre", "R350"], ["Gel + Tips Art", "R280"],
+                ["Gel Overlay", "R150"], ["Manicure", "R250"], ["Pedicure", "R350"], ["French Tips", "R350"],
+                ["Repairs", "R20"], ["Nail Art (per nail)", "R10"], ["Soak Off", "R50"], ["Refill", "R150"],
+              ].map(([service, price], idx) => (
+                <div key={idx} className="flex justify-between items-center border-b border-gray-100 pb-3 md:pb-4 last:border-none">
+                  <div className="flex items-center gap-2 md:gap-3">
+                    <FaCheckCircle className="text-lime-500 text-sm md:text-base" />
+                    <span className="font-medium text-sm md:text-base text-slate-900">{service}</span>
+                  </div>
+                  <span className="font-bold text-lime-600 text-sm md:text-base">{price}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Makeup */}
+          <div className="rounded-3xl bg-white border border-gray-200 shadow-xl overflow-hidden hover:shadow-2xl hover:shadow-lime-500/10 transition-shadow duration-300 flex flex-col md:col-span-2 lg:col-span-1">
+            <div className="bg-gradient-to-r from-lime-50 to-emerald-50 border-b border-gray-200 p-6 md:p-8">
+              <p className="uppercase tracking-[4px] md:tracking-[5px] text-lime-600 text-xs md:text-sm font-semibold">Makeup</p>
+              <h3 className="text-3xl md:text-4xl font-bold text-slate-900 mt-1 md:mt-2">Makeup Studio</h3>
+              <p className="text-gray-600 text-sm md:text-base mt-2 md:mt-3">Professional makeup for every occasion.</p>
+            </div>
+            <div className="p-5 md:p-7 space-y-4 md:space-y-5 flex-1">
+              {[
+                ["Full Facebeat", "R300"], ["Make-Up (Without Lashes)", "R250"], ["Lashes Installation", "R300"], ["Eyebrow Tweezer", "R50"],
+              ].map(([service, price], idx) => (
+                <div key={idx} className="flex justify-between items-center border-b border-gray-100 pb-3 md:pb-4 last:border-none">
+                  <div className="flex items-center gap-2 md:gap-3">
+                    <FaCheckCircle className="text-lime-500 text-sm md:text-base" />
+                    <span className="font-medium text-sm md:text-base text-slate-900">{service}</span>
+                  </div>
+                  <span className="font-bold text-lime-600 text-sm md:text-base">{price}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
-
-        {/* Price Notice */}
-        <div className="mt-16 md:mt-20 bg-slate-100 rounded-[28px] md:rounded-[32px] p-6 md:p-10 border border-slate-200">
-          <h3 className="text-2xl md:text-3xl font-bold text-slate-900">Pricing Information</h3>
-          <p className="text-gray-600 text-sm md:text-base leading-7 md:leading-8 mt-4 md:mt-6">
-            Prices may vary depending on hair length, thickness,
-            style selected and any additional products required.
-            Please contact us for an accurate quotation before your appointment.
-          </p>
-        </div>
-
-        {/* CTA */}
-        <div className="mt-16 md:mt-20 bg-slate-900 rounded-[28px] md:rounded-[36px] overflow-hidden">
-          <div className="text-center py-12 md:py-20 px-4 sm:px-6 md:px-8">
-            <p className="uppercase tracking-[4px] md:tracking-[5px] text-lime-400 font-semibold text-xs md:text-sm">
-              READY TO BOOK?
-            </p>
-            <h3 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-3 md:mt-5">
-              Let's Create Your Next Look
-            </h3>
-            <p className="text-slate-300 text-base sm:text-lg md:text-lg leading-7 md:leading-9 max-w-3xl mx-auto mt-4 md:mt-8 px-4">
-              Whether it's braids, nails, treatments or piercing,
-              we're ready to welcome you to Levels On Ice.
-            </p>
-            <a
-              href="https://wa.me/27813906634"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center bg-lime-400 text-black px-6 sm:px-8 md:px-10 py-3 sm:py-4 md:py-5 rounded-full font-semibold hover:bg-lime-300 hover:scale-105 transition duration-300 mt-6 md:mt-10 text-sm sm:text-base"
-            >
-              Book via WhatsApp
-            </a>
-          </div>
-        </div>
-
       </div>
     </section>
   );
