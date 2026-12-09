@@ -28,12 +28,35 @@ export default function PriceList() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
             {[
-              ["Straight Back", "From R300"],
               ["Knotless Braids", "From R550"],
-              ["Tribal Braids", "From R450"],
-              ["Fulani Braids", "From R400"],
+              ["Goddess Braids", "From R600"],
+              ["Goddess Braids (Shoulder Length)", "From R450"],
               ["Boho Braids", "From R600"],
-              ["Stitch Braids", "From R250"],
+              ["Box Braids / Normal Braids", "From R500"],
+              ["French Curls", "From R550"],
+              ["French Curls (Short)", "From R550"],
+              ["French Curls Goddess", "From R600"],
+              ["Jayda Wayda", "From R450"],
+              ["Sew In / Crochets", "From R350"],
+              ["Cornrows (Wig Lines)", "From R100"],
+              ["Cornrows (With Style)", "From R150"],
+              ["Cornrows (Style & Small)", "From R200"],
+              ["Amabhengi", "From R500"],
+              ["Amabhengi + Curls", "From R550"],
+              ["Straight Up", "From R400"],
+              ["Straight Up + Curls", "From R420"],
+              ["Straight Back + Curls", "From R350"],
+              ["Straight Back", "From R300"],
+              ["Straight Side", "From R400"],
+              ["Twist + Curls", "From R600"],
+              ["Twist", "From R550"],
+              ["Bob Braids", "From R400"],
+              ["Gel Phondo", "From R250"],
+              ["Passion Twist", "From R500"],
+              ["Passion Twist (Small Size)", "From R550"],
+              ["Butterfly Locs", "From R500"],
+              ["Butterfly Locs (Hand Made)", "From R600"],
+              ["Jungle Braids", "From R700"],
             ].map(([service, price]) => (
               <div
                 key={service}
@@ -46,20 +69,20 @@ export default function PriceList() {
           </div>
         </div>
 
-        {/* Nails */}
+        {/* Wash & Relax */}
         <div>
           <div className="flex items-center gap-3 md:gap-4 mb-6 md:mb-10">
             <div className="w-8 md:w-12 h-1 bg-lime-500 rounded-full" />
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900">Nails</h3>
+            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900">Wash &amp; Relax</h3>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
             {[
-              ["Gel Polish", "From R150"],
-              ["Acrylic Full Set", "From R250"],
-              ["French Tips", "From R280"],
-              ["Nail Art", "From R50"],
-              ["Gel Overlay", "From R180"],
-              ["Soak Off", "From R80"],
+              ["Wash Short Hair", "From R50"],
+              ["Afro Wash", "From R100"],
+              ["Restore / Soft n Free", "From R150"],
+              ["Dark n Lovely", "From R250"],
+              ["Blow Out", "From R100"],
+              ["Treatment", "From R150"],
             ].map(([service, price]) => (
               <div
                 key={service}
