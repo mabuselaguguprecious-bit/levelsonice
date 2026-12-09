@@ -28,11 +28,11 @@ export default function PriceList() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
             {[
-              ["Straight Back", "From R180"],
-              ["Knotless Braids", "From R350"],
+              ["Straight Back", "From R300"],
+              ["Knotless Braids", "From R550"],
               ["Tribal Braids", "From R450"],
               ["Fulani Braids", "From R400"],
-              ["Boho Braids", "From R500"],
+              ["Boho Braids", "From R600"],
               ["Stitch Braids", "From R250"],
             ].map(([service, price]) => (
               <div
