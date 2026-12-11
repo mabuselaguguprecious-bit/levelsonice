@@ -151,18 +151,22 @@ export default function Pricing() {
             </div>
             <div className="p-5 md:p-7 space-y-4 md:space-y-5 flex-1">
               {[
-                ["Plain", "R250"],
-                ["Acrylic Overlay", "R200"],
-                ["Ombre", "R350"],
-                ["Gel + Tips Art", "R280"],
-                ["Gel Overlay", "R150"],
-                ["Manicure", "R250"],
+                ["Plain Acrylic", "R300"],
+                ["Gel Overlay", "R200"],
+                ["Acrylic Overlay", "R250"],
+                ["Plain Gel Tips", "R280"],
+                ["French Gel Tips", "R300"],
+                ["Gel on Toes", "R200"],
+                ["Acrylic on Toes", "R250"],
+                ["Repairs (each)", "R30"],
+                ["Nail Art (per nail)", "R20"],
+                ["Soak Off Gel", "R100"],
+                ["Soak Off Acrylic", "R150"],
+                ["Refill", "R200"],
+                ["Special Combo (Gel Tips + Gel on Toes)", "R350"],
                 ["Pedicure", "R350"],
-                ["French Tips", "R350"],
-                ["Repairs", "R20"],
-                ["Nail Art (per nail)", "R10"],
-                ["Soak Off", "R50"],
-                ["Refill", "R150"],
+                ["Manicure", "R200"],
+                ["Pedi and Mani", "R400"],
               ].map(([service, price], idx) => (
                 <div
                   key={idx}
